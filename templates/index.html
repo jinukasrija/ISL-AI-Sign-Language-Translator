@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ISL AI Sign Language Translator</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>ISL AI Sign Language Translator</h1>
+        <p>Breaking Communication Barriers with Artificial Intelligence</p>
+    </header>
+
+    <main class="container">
+
+        <section class="camera-section">
+
+            <h2>Live Hand Detection</h2>
+
+            <div class="camera-container">
+
+                <video id="webcam" autoplay playsinline></video>
+
+                <canvas id="output_canvas"></canvas>
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="startBtn">Start Camera</button>
+
+                <button id="stopBtn">Stop Camera</button>
+
+            </div>
+
+            <p id="status">Camera is currently stopped.</p>
+
+        </section>
+
+
+        <section class="result-section">
+
+            <h2>Translation Result</h2>
+
+            <div class="result-box">
+
+                <h3>Detected Gesture</h3>
+
+                <p id="gestureResult">
+                    Waiting for hand detection...
+                </p>
+
+            </div>
+
+            <div class="result-box">
+
+                <h3>Translated Text</h3>
+
+                <p id="translatedText">
+                    Your translation will appear here.
+                </p>
+
+            </div>
+
+          <div class="result-box">
+
+    <h3>Sentence Builder</h3>
+
+    <p id="sentenceText">
+        Your sentence will appear here.
+    </p>
+
+    <button id="addGestureBtn">Add Gesture</button>
+
+    <button id="clearSentenceBtn">Clear Sentence</button>
+
+    <button id="speakBtn">🔊 Speak Sentence</button>
+</div> 
+
+<div class="result-box">
+
+    <h3>Translation History</h3>
+
+    <ul id="historyList">
+        <li>No translation history yet.</li>
+    </ul>
+
+    <button id="clearHistoryBtn">Clear History</button>
+
+    </div>
+
+        </section>
+
+    <section class="result-section">
+
+    <h2>ISL Gesture Dictionary</h2>
+
+    <div class="result-box">
+        <h3>ONE</h3>
+        <p>One finger raised.</p>
+        <p>Category: Finger Counting</p>
+    </div>
+
+    <div class="result-box">
+        <h3>TWO</h3>
+        <p>Two fingers raised.</p>
+        <p>Category: Finger Counting</p>
+    </div>
+
+    <div class="result-box">
+        <h3>THREE</h3>
+        <p>Three fingers raised.</p>
+        <p>Category: Finger Counting</p>
+    </div>
+
+    <div class="result-box">
+        <h3>FOUR</h3>
+        <p>Four fingers raised.</p>
+        <p>Category: Finger Counting</p>
+    </div>
+
+    <div class="result-box">
+        <h3>FIST</h3>
+        <p>All four fingers folded.</p>
+        <p>Category: Hand Gesture</p>
+    </div>
+
+    <div class="result-box">
+        <h3>OPEN PALM</h3>
+        <p>All four fingers raised.</p>
+        <p>Category: Hand Gesture</p>
+    </div>
+
+</section>
+
+    </main>
+
+    <script type="module" src="/static/js/hand_detection.js"></script>
+
+</body>
+
+</html>
